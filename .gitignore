@@ -1,0 +1,12 @@
+node_modules/
+dist/
+server/dist/
+client/dist/
+.env
+tmp/
+tmp_drivebatch/
+server/tmp_drivebatch/
+uploads/
+downloads/
+*.log
+.DS_Store
